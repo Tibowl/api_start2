@@ -4274,7 +4274,7 @@
         "api_equip_type": {
             "1": null,
             "2": [564],
-            "4": [10, 11, 66, 220, 524, 565],
+            "4": [66, 220, 524, 565, 10, 11],
             "5": null,
             "12": null,
             "17": null,
@@ -4562,6 +4562,76 @@
             "46": null,
             "54": null,
             "95": null
+        }
+    },
+    "755": {
+        "api_equip_type": {
+            "1": null,
+            "5": null,
+            "12": null,
+            "14": null,
+            "15": null,
+            "17": null,
+            "20": null,
+            "21": null,
+            "23": null,
+            "24": null,
+            "27": null,
+            "29": null,
+            "30": null,
+            "33": null,
+            "36": null,
+            "37": null,
+            "39": null,
+            "43": null,
+            "54": null
+        }
+    },
+    "756": {
+        "api_equip_type": {
+            "1": null,
+            "5": null,
+            "12": null,
+            "14": null,
+            "15": null,
+            "17": null,
+            "20": null,
+            "21": null,
+            "23": null,
+            "24": null,
+            "27": null,
+            "29": null,
+            "30": null,
+            "33": null,
+            "34": null,
+            "36": null,
+            "37": null,
+            "39": null,
+            "43": null,
+            "54": null
+        }
+    },
+    "757": {
+        "api_equip_type": {
+            "1": null,
+            "5": null,
+            "12": null,
+            "14": null,
+            "15": null,
+            "17": null,
+            "20": null,
+            "21": null,
+            "23": null,
+            "24": null,
+            "27": null,
+            "29": null,
+            "30": null,
+            "33": null,
+            "36": null,
+            "37": null,
+            "39": null,
+            "43": null,
+            "54": null
         }
     },
     "877": {
@@ -5451,8 +5521,8 @@
     "978": {
         "api_equip_type": {
             "1": null,
-            "2": [50, 90, 6],
-            "4": [10, 11, 66, 220, 524, 565],
+            "2": [6, 50, 90],
+            "4": [11, 66, 220, 524, 565, 10],
             "12": null,
             "13": null,
             "14": null,
@@ -5481,6 +5551,29 @@
             "21": null,
             "23": null,
             "29": null,
+            "33": null,
+            "36": null,
+            "37": null,
+            "39": null,
+            "43": null,
+            "54": null
+        }
+    },
+    "980": {
+        "api_equip_type": {
+            "1": null,
+            "5": null,
+            "12": null,
+            "14": null,
+            "15": null,
+            "17": null,
+            "20": null,
+            "21": null,
+            "23": null,
+            "24": null,
+            "27": null,
+            "29": null,
+            "30": null,
             "33": null,
             "36": null,
             "37": null,
@@ -6221,7 +6314,7 @@
         "api_equip_type": {
             "1": null,
             "2": [4],
-            "4": [524, 11],
+            "4": [11, 524],
             "10": null,
             "12": null,
             "13": null,

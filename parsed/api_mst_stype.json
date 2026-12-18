@@ -1034,7 +1034,7 @@
     },
     "api_id": 10,
     "api_kcnt": 5,
-    "api_max_slotplus": 0,
+    "api_max_slotplus": 3,
     "api_name": "航空戦艦",
     "api_scnt": 4,
     "api_sortno": 10
